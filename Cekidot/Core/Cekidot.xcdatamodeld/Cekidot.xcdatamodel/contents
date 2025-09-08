@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<model type="com.apple.IDECoreDataModeler.DataModel" documentVersion="1.0" lastSavedToolsVersion="23788" systemVersion="24G84" minimumToolsVersion="Automatic" sourceLanguage="Swift" userDefinedModelVersionIdentifier="">
+    <entity name="Achievement" representedClassName="Achievement" syncable="YES" codeGenerationType="class"/>
+    <entity name="ParentTask" representedClassName="ParentTask" syncable="YES" codeGenerationType="class"/>
+    <entity name="Profile" representedClassName="Profile" syncable="YES" codeGenerationType="class"/>
+    <entity name="SubTask" representedClassName="SubTask" syncable="YES" codeGenerationType="class"/>
+</model>
