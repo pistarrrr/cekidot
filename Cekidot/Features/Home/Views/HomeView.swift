@@ -32,7 +32,7 @@ struct HomeView: View {
                 Spacer(minLength: 10)  // kasih ruang biar gak nabrak
 
                 Button(action: {
-                    print("Tambah task tapped")
+                    NewTaskView()
                 }) {
                     Image(systemName: "square.and.pencil")
                         .font(.system(size: 22, weight: .bold))
